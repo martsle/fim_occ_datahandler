@@ -1,0 +1,22 @@
+ROBOT_HOST=1.1.1.1 # IP Address of the robot
+ROBOT_PORT=30004 # Port of the robot
+
+EXTRUDER_PORT=/dev/ttyUSB0 # Port for the extruder
+
+FILE_STD_DIR=./stdFiles # Directory for standard files
+NEO4J_URI=neo4j+ssc://<user value>.databases.neo4j.io # URI for the Neo4j database
+NEO4J_USER=neo4j # Username for the Neo4j database
+NEO4J_TOKEN=<user value> # Token for the Neo4j database
+NEO4J_AUTH=${NEO4J_USER} ${NEO4J_TOKEN} # Authentication for the Neo4j database
+
+INFLUX_HOST=http://1.1.1.1:8086 # Host address for the InfluxDB
+INFLUX_TOKEN=<user value> # Token for the InfluxDB
+INFLUX_ORG=<user value> # Organization for the InfluxDB
+INFLUX_DATABASE=<user value> # Database for the InfluxDB
+
+AIRTABLE_PERSONAL_ACCESS_TOKEN=<user value> # Personal access token for Airtable
+AIRTABLE_BASE_ID=<user value> # Base ID for Airtable
+
+FTP_HOST=1.1.1.1
+FTP_USER=<user value>  # Use 'anonymous' if enabled
+FTP_PASS=<user value>  # Leave empty for anonymous

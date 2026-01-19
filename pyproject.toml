@@ -1,0 +1,25 @@
+[build-system]
+requires = ["uv_build >= 0.9.11"]
+build-backend = "uv_build"
+
+[project]
+name = "fimocc"
+version = "0.2.5"
+authors = [ 
+    { name="Martin Slepicka", email="martin.slepicka@tum.de" },
+    ]
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "matplotlib>=3.10.3",
+    "neo4j>=5.28.1",
+    "numpy>=2.2.6",
+    "pyqt6>=6.9.0",
+    "ifcopenshell>=0.8.0",
+    "fimkin",
+]
+
+[tool.uv.sources]
+fimkin = { git = "https://github.com/martsle/fim_kinematics", branch = "main" }
